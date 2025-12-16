@@ -1,4 +1,4 @@
-## Project Overview
+## Project Overview ![Profile Views](https://komarev.com/ghpvc/?username=saud-albattat&color=yellow&style=flat-square&label=Profile+Views)
 This project analyzes data from the **Early Supported Stroke Discharge Vocational Rehabilitation (ESSVR)** trial. The goal is to evaluate the effectiveness of the ESSVR programme compared to usual care for stroke survivors, specifically focusing on their return to work and general health outcomes.
 
 The analysis is performed using **R** and **R Markdown**, utilizing statistical methods such as Logistic Regression, Survival Analysis (Kaplan-Meier & Cox Proportional Hazards), and Linear Regression.
